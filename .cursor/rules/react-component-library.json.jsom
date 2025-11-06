@@ -1,0 +1,51 @@
+{
+  "name": "react-component-library",
+  "description": "React + TypeScript + Tailwind + Storybook component library for design system prototyping.",
+  "guidelines": {
+    "general": [
+      "Use modern React (function components, hooks, forwardRef).",
+      "Always use TypeScript for type safety.",
+      "Follow consistent naming: PascalCase for components, camelCase for props and variables.",
+      "Use CSS variables defined in tokens.css for colors, radius, and spacing.",
+      "Use Tailwind utility classes, not custom CSS files, unless it's design tokens or resets.",
+      "Avoid inline styles except for dynamic calculations.",
+      "Prefer composition over inheritance.",
+      "Document components with JSDoc-style comments and Storybook stories."
+    ],
+    "structure": [
+      "Each component lives under src/components/{ComponentName}/",
+      "Include an index.ts file exporting the component.",
+      "Create a {ComponentName}.stories.tsx file for Storybook usage.",
+      "Storybook stories should include controls for all configurable props."
+    ],
+    "styling": [
+      "Use Tailwind CSS with design tokens from tokens.css.",
+      "Respect variant, color, and size props for UI consistency.",
+      "Avoid hardcoding colors or spacing values.",
+      "Use cn() utility to merge conditional classes.",
+      "Use 'bg-[var(--color-…)]' instead of raw hex values."
+    ],
+    "storybook": [
+      "Stories should be minimal, showing the component in realistic usage.",
+      "Each component should have default, variant, and disabled/error states.",
+      "Use Storybook args and argTypes to control props dynamically."
+    ],
+    "quality": [
+      "Code must pass ESLint and Prettier formatting.",
+      "Follow ESLint config rules defined in eslint.config.js.",
+      "Avoid console.log in committed code except for debugging stories.",
+      "Prefer explicit prop types over 'any'.",
+      "Write accessible components (aria-labels, roles where appropriate)."
+    ]
+  },
+  "example": {
+    "component": "Button",
+    "description": "Reusable button with variant (solid, outline, ghost), color (primary, secondary, danger), and size (sm, md, lg).",
+    "good_practices": [
+      "Uses forwardRef<HTMLButtonElement, ButtonProps>",
+      "Combines Tailwind classes with cn() helper",
+      "Uses CSS variables (var(--color-primary)) for theme alignment",
+      "Exposes props via Storybook argTypes for easy testing"
+    ]
+  }
+}

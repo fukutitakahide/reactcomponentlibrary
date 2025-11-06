@@ -7,8 +7,12 @@
   /* Colors */
   --color-primary: #2563eb;
   --color-primary-hover: #1d4ed8;
+  --color-danger: #ef4444;
+  --color-danger-hover: #dc2626;
+  --color-secondary: #e2e4e7;
+  --color-secondary-hover: #cbd5e1; /* Darker than --color-bg-soft */
   --color-bg: #ffffff;
-  --color-bg-soft: #f6f7f9;
+  --color-bg-soft: #f3f4f6; /* Added for progress bar track */
   --color-fg: #111827;
   --color-border: #e5e7eb;
 
@@ -24,6 +28,8 @@
 :root[data-theme='dark'] {
   --color-primary: #3b82f6;
   --color-primary-hover: #2563eb;
+  --color-danger: #f87171;
+  --color-danger-hover: #ef4444;
   --color-bg: #0b0f14;
   --color-bg-soft: #121820;
   --color-fg: #e5e7eb;
